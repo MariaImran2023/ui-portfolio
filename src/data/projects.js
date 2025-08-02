@@ -4,6 +4,7 @@ import port from '../assets/portfolio.png';
 import n from '../assets/n.png';
 import career from '../assets/career.png';
 import smart from '../assets/smart.png';
+import i2c from '../assets/i2c.png';
 
 export const PROJECTS = [
     {
@@ -19,8 +20,16 @@ export const PROJECTS = [
       image: career,
       description: "A web application that suggests career paths based on user-entered skills. Real-world job data was collected and preprocessed, and a custom matching algorithm was created to rank suitable roles. A Flask API powered the backend logic, and Plotly was used for data visualization on the frontend. The application was deployed with the backend on Railway and the frontend on Vercel",
       technologies: ["Flask", "Python", "Pandas", "React JS", "Plotly"],
-      github: ["https://github.com/MariaImran2023/career-recommender"],
-      live: ['https://career-recommender-lilac.vercel.app/']
+      github: ["https://github.com/MariaImran2023/i2c-frontend"],
+      live: ['https://i2c-frontend-23d3.vercel.app/']
+    },
+    {
+      title: "i2c Interface",
+      image: i2c,
+      description: "A pixel-perfect, accessibility-compliant responsive web interface developed based on a provided Figma design. The UI was implemented using React.js with strict adherence to W3C HTML validation and WCAG AA accessibility standards (cleared with AxeTool). It includes a fully functional slider component, form with native JavaScript validation (no external libraries), and local storage support to persist submission state and prevent duplicate entries.",
+      technologies: ["React.js", "JavaScript", "HTML5", "CSS3", "Local Storage", "Accessibility (WCAG AA)"],
+      github: ["https://github.com/MariaImran2023/netflix-recommender"],
+      live: ['https://netflix-recommender-five.vercel.app/']
     },
     {
       title: "Smart-Hire: AI-Based Recruitment Platform",
@@ -34,7 +43,6 @@ export const PROJECTS = [
       description: "The News App, developed using React JS, fetches daily updated news from NewsAPI and presents them in a structured manner. Users can switch between various news categories, including General, Business, Entertainment, Health, Science, Sports, and Technology. The app features dark and light mode options, infinite scroll for continuous browsing, and a loading indicator for a smoother experience. It incorporates both class-based and function-based components to demonstrate a versatile approach to React development.",
       technologies: ["HTML", "CSS", "JavaScript", "React JS", "News API"],
       github: ["https://github.com/MariaImran2023/NewsApp-Function-Based-Components-React"],
-      live: ['https://news-app-function-based-components.vercel.app/']
     },
     {
       title: "SignUp using Firebase",
